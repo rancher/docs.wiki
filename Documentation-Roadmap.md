@@ -7,3 +7,4 @@ Deliverable | Delivery Date | Description
 Logging/Pipelines | 7/24 | Publication of documentation for A) configuration of logging and B) Configuration of pipelines.
 Nodes | 7/26 | Publication of docs for scaling nodes up and down.
 Expanded Rancher CLI | 7/31 | More detailed documentation of Rancher CLI parameters along with usage examples.
+Visuals | 8/7 | Rancher and Kubernetes deal with abstractions that are hard to understand without visuals. I will create diagrams that will help our community better understand Rancher and Kubernetes concepts.
