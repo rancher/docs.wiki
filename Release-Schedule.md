@@ -4,7 +4,7 @@
 
 # Milestones
 
-- ![Content Restructure Milestones](https://github.com/rancher/docs/milestone/10)
+- [Content Restructure Milestones](https://github.com/rancher/docs/milestone/10)
 
 # Deliverable Goals
 
