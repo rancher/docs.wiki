@@ -4,7 +4,7 @@ Documentation goals for week 8/13
 
 Rolled from last week:
 
-[] Publish documentation for [Rancher v2.0.7](https://github.com/rancher/docs/milestone/16).
+[ ] Publish documentation for [Rancher v2.0.7](https://github.com/rancher/docs/milestone/16).
 [] Draft documentation for API auditing.
 [] Complete work on [documentation gaps](https://github.com/rancher/docs/milestone/19). 
 
