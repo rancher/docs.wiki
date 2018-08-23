@@ -165,4 +165,13 @@ Accordions make sections that are collapsible/expandable.
 
 Separate information by different tabs.
 
-TBD. <!-- Get usage from Lauren -->
+```
+{{% tabs %}}
+   {{% tab "tab one title" %}}
+     tab one content
+   {{% /tab %}}
+   {{% tab "tab two title" %}}
+     tab two content
+   {{% /tab %}}
+ {{% /tabs %}}
+```
